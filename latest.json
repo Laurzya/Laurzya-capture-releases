@@ -1,22 +1,14 @@
 {
-  "version": "2.4.0",
-  "notes": "### Nouveautés\n- Windows 11 et Mac : installateurs de la dernière version, avec mises à jour intégrées.\n- Les mises à jour viennent maintenant de l'adresse GitHub « Laurzya ».",
-  "notes_en": "### What's new\n- Windows 11 and Mac: installers for the latest version, with built-in updates.\n- Updates now come from the “Laurzya” GitHub address.",
-  "notes_es": "### Novedades\n- Windows 11 y Mac: instaladores de la última versión, con actualizaciones integradas.\n- Las actualizaciones vienen ahora de la dirección GitHub «Laurzya».",
+  "version": "2.5.0",
+  "notes": "### Nouveautés\n- FreeBSD 15.1 : Laurzya Capture existe maintenant en paquet .pkg (capture, éditeur, vidéo, mises à jour intégrées).\n- Debian : rien ne change.",
+  "notes_en": "### What's new\n- FreeBSD 15.1: Laurzya Capture is now available as a .pkg package (capture, editor, video, built-in updates).\n- Debian: nothing changes.",
+  "notes_es": "### Novedades\n- FreeBSD 15.1: Laurzya Capture ya está disponible como paquete .pkg (captura, editor, vídeo, actualizaciones integradas).\n- Debian: no cambia nada.",
   "deb": {
-    "file": "2.4.0/laurzya-capture_2.4.0_amd64.deb",
-    "sha256": "b4fefab3e20940f2a6d32f2f10ad7c13934e9ef7db439d481b07edfc9b19ca79"
+    "file": "2.5.0/laurzya-capture_2.5.0_amd64.deb",
+    "sha256": "f0a79a305a8ed0f43018075ff236e24a96680430aed5fd422b105324580af808"
   },
   "notes_i18n": {
-    "en": "### What's new\n- Windows 11 and Mac: installers for the latest version, with built-in updates.\n- Updates now come from the “Laurzya” GitHub address.",
-    "es": "### Novedades\n- Windows 11 y Mac: instaladores de la última versión, con actualizaciones integradas.\n- Las actualizaciones vienen ahora de la dirección GitHub «Laurzya»."
-  },
-  "exe": {
-    "file": "2.4.0/Laurzya-Capture_2.4.0_x64-setup.exe",
-    "sha256": "3554d9371684dfde922908f92b647b9b4359da86c7e50ded7b830c6b6b0c1bb3"
-  },
-  "dmg": {
-    "file": "2.4.0/Laurzya-Capture_2.4.0_universal.dmg",
-    "sha256": "1542907fecd265f132f5ae3fd51507f90f357fbb005982978ba5e0eba715007f"
+    "en": "### What's new\n- FreeBSD 15.1: Laurzya Capture is now available as a .pkg package (capture, editor, video, built-in updates).\n- Debian: nothing changes.",
+    "es": "### Novedades\n- FreeBSD 15.1: Laurzya Capture ya está disponible como paquete .pkg (captura, editor, vídeo, actualizaciones integradas).\n- Debian: no cambia nada."
   }
 }

@@ -2,7 +2,7 @@
 
 Outil de capture d'écran simple, façon Snipping Tool, pour Linux et Windows 11 (capture d image + vidéo de l écran). Gratuit. Gamme [Laurzya](https://laurzya.com).
 
-Dernière version : **2.4.0**
+Dernière version : **2.5.0**
 
 ## Windows 11 (version à tester)
 
