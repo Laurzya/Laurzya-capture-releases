@@ -1,0 +1,14 @@
+{
+  "version": "2.5.0",
+  "notes": "### Nouveautés\n- FreeBSD 15.1 : Laurzya Capture existe maintenant en paquet .pkg (capture, éditeur, vidéo, mises à jour intégrées).\n- Debian : rien ne change.",
+  "notes_en": "### What's new\n- FreeBSD 15.1: Laurzya Capture is now available as a .pkg package (capture, editor, video, built-in updates).\n- Debian: nothing changes.",
+  "notes_es": "### Novedades\n- FreeBSD 15.1: Laurzya Capture ya está disponible como paquete .pkg (captura, editor, vídeo, actualizaciones integradas).\n- Debian: no cambia nada.",
+  "notes_i18n": {
+    "en": "### What's new\n- FreeBSD 15.1: Laurzya Capture is now available as a .pkg package (capture, editor, video, built-in updates).\n- Debian: nothing changes.",
+    "es": "### Novedades\n- FreeBSD 15.1: Laurzya Capture ya está disponible como paquete .pkg (captura, editor, vídeo, actualizaciones integradas).\n- Debian: no cambia nada."
+  },
+  "pkg": {
+    "file": "2.5.0/laurzya-capture-2.5.0-freebsd-amd64.pkg",
+    "sha256": "0f848a1d6a52911c08954bf687718b4cf92e0f3423347f55ed3665b2f614ca42"
+  }
+}
