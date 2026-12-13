@@ -1,14 +1,14 @@
 {
-  "version": "2.5.0",
-  "notes": "### Nouveautés\n- FreeBSD 15.1 : Laurzya Capture existe maintenant en paquet .pkg (capture, éditeur, vidéo, mises à jour intégrées).\n- Debian : rien ne change.",
-  "notes_en": "### What's new\n- FreeBSD 15.1: Laurzya Capture is now available as a .pkg package (capture, editor, video, built-in updates).\n- Debian: nothing changes.",
-  "notes_es": "### Novedades\n- FreeBSD 15.1: Laurzya Capture ya está disponible como paquete .pkg (captura, editor, vídeo, actualizaciones integradas).\n- Debian: no cambia nada.",
+  "version": "2.5.1",
+  "notes": "### Sécurité\n- Mises à jour plus sûres : le paquet est téléchargé dans un dossier privé au nom aléatoire, que personne d'autre ne peut modifier avant l'installation.\n### Nouveautés\n- Raccourci Maj+Super+S ajouté aussi sous Xfce.\n- FreeBSD : session X11 (Xorg) seulement, message clair sous Wayland.",
+  "notes_en": "### Security\n- Safer updates: the package is downloaded to a private, randomly named folder that nobody else can modify before installation.\n### What's new\n- Shift+Super+S shortcut now also added on Xfce.\n- FreeBSD: X11 (Xorg) sessions only, clear message on Wayland.",
+  "notes_es": "### Seguridad\n- Actualizaciones más seguras: el paquete se descarga en una carpeta privada con nombre aleatorio, que nadie más puede modificar antes de la instalación.\n### Novedades\n- Atajo Mayús+Super+S añadido también en Xfce.\n- FreeBSD: solo sesión X11 (Xorg), mensaje claro en Wayland.",
   "deb": {
-    "file": "2.5.0/laurzya-capture_2.5.0_amd64.deb",
-    "sha256": "f0a79a305a8ed0f43018075ff236e24a96680430aed5fd422b105324580af808"
+    "file": "2.5.1/laurzya-capture_2.5.1_amd64.deb",
+    "sha256": "745c13a9a300c1a4d69d022638b1802f90e5861e62a75cdea32c751c878697cb"
   },
   "notes_i18n": {
-    "en": "### What's new\n- FreeBSD 15.1: Laurzya Capture is now available as a .pkg package (capture, editor, video, built-in updates).\n- Debian: nothing changes.",
-    "es": "### Novedades\n- FreeBSD 15.1: Laurzya Capture ya está disponible como paquete .pkg (captura, editor, vídeo, actualizaciones integradas).\n- Debian: no cambia nada."
+    "en": "### Security\n- Safer updates: the package is downloaded to a private, randomly named folder that nobody else can modify before installation.\n### What's new\n- Shift+Super+S shortcut now also added on Xfce.\n- FreeBSD: X11 (Xorg) sessions only, clear message on Wayland.",
+    "es": "### Seguridad\n- Actualizaciones más seguras: el paquete se descarga en una carpeta privada con nombre aleatorio, que nadie más puede modificar antes de la instalación.\n### Novedades\n- Atajo Mayús+Super+S añadido también en Xfce.\n- FreeBSD: solo sesión X11 (Xorg), mensaje claro en Wayland."
   }
 }
