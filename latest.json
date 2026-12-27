@@ -1,0 +1,18 @@
+{
+  "version": "2.5.1",
+  "notes": "### Sécurité\n- Mises à jour plus sûres : le paquet est téléchargé dans un dossier privé au nom aléatoire, que personne d'autre ne peut modifier avant l'installation.\n### Nouveautés\n- Raccourci Maj+Super+S ajouté aussi sous Xfce.\n- FreeBSD : session X11 (Xorg) seulement, message clair sous Wayland.",
+  "notes_en": "### Security\n- Safer updates: the package is downloaded to a private, randomly named folder that nobody else can modify before installation.\n### What's new\n- Shift+Super+S shortcut now also added on Xfce.\n- FreeBSD: X11 (Xorg) sessions only, clear message on Wayland.",
+  "notes_es": "### Seguridad\n- Actualizaciones más seguras: el paquete se descarga en una carpeta privada con nombre aleatorio, que nadie más puede modificar antes de la instalación.\n### Novedades\n- Atajo Mayús+Super+S añadido también en Xfce.\n- FreeBSD: solo sesión X11 (Xorg), mensaje claro en Wayland.",
+  "deb": {
+    "file": "2.5.1/laurzya-capture_2.5.1_amd64.deb",
+    "sha256": "745c13a9a300c1a4d69d022638b1802f90e5861e62a75cdea32c751c878697cb"
+  },
+  "rpm": {
+    "file": "2.5.1/laurzya-capture-2.5.1-1.x86_64.rpm",
+    "sha256": "216d74ed33981b3c10a2fbaee61fe3118c4facf20e86bda038e4b1d4fe6fc81b"
+  },
+  "notes_i18n": {
+    "en": "### Security\n- Safer updates: the package is downloaded to a private, randomly named folder that nobody else can modify before installation.\n### What's new\n- Shift+Super+S shortcut now also added on Xfce.\n- FreeBSD: X11 (Xorg) sessions only, clear message on Wayland.",
+    "es": "### Seguridad\n- Actualizaciones más seguras: el paquete se descarga en una carpeta privada con nombre aleatorio, que nadie más puede modificar antes de la instalación.\n### Novedades\n- Atajo Mayús+Super+S añadido también en Xfce.\n- FreeBSD: solo sesión X11 (Xorg), mensaje claro en Wayland."
+  }
+}

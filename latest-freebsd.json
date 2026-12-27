@@ -1,0 +1,14 @@
+{
+  "version": "2.5.1",
+  "notes": "### Sécurité\n- Mises à jour plus sûres : le paquet est téléchargé dans un dossier privé au nom aléatoire, que personne d'autre ne peut modifier avant l'installation.\n### Nouveautés\n- Raccourci Maj+Super+S ajouté aussi sous Xfce.\n- FreeBSD : session X11 (Xorg) seulement, message clair sous Wayland.",
+  "notes_en": "### Security\n- Safer updates: the package is downloaded to a private, randomly named folder that nobody else can modify before installation.\n### What's new\n- Shift+Super+S shortcut now also added on Xfce.\n- FreeBSD: X11 (Xorg) sessions only, clear message on Wayland.",
+  "notes_es": "### Seguridad\n- Actualizaciones más seguras: el paquete se descarga en una carpeta privada con nombre aleatorio, que nadie más puede modificar antes de la instalación.\n### Novedades\n- Atajo Mayús+Super+S añadido también en Xfce.\n- FreeBSD: solo sesión X11 (Xorg), mensaje claro en Wayland.",
+  "notes_i18n": {
+    "en": "### Security\n- Safer updates: the package is downloaded to a private, randomly named folder that nobody else can modify before installation.\n### What's new\n- Shift+Super+S shortcut now also added on Xfce.\n- FreeBSD: X11 (Xorg) sessions only, clear message on Wayland.",
+    "es": "### Seguridad\n- Actualizaciones más seguras: el paquete se descarga en una carpeta privada con nombre aleatorio, que nadie más puede modificar antes de la instalación.\n### Novedades\n- Atajo Mayús+Super+S añadido también en Xfce.\n- FreeBSD: solo sesión X11 (Xorg), mensaje claro en Wayland."
+  },
+  "pkg": {
+    "file": "2.5.1/laurzya-capture-2.5.1-freebsd-amd64.pkg",
+    "sha256": "b21bb6f86f3f3dc586d4efe68e91c6b0f4b6b1bd2b5895d92621aa6067e7f479"
+  }
+}
