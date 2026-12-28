@@ -10,5 +10,9 @@
   "deb": {
     "file": "2.5.2/laurzya-capture_2.5.2_amd64.deb",
     "sha256": "fce5c0dd232ea96662ca0a983d1fff63df9629e95e9abee216566fb6e31cc0d5"
+  },
+  "rpm": {
+    "file": "2.5.2/laurzya-capture-2.5.2-1.x86_64.rpm",
+    "sha256": "d91549bf91295c5ffed022792cf157ad45ee1e736607a17f8fc2b51df063d175"
   }
 }
