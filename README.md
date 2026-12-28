@@ -4,6 +4,12 @@ Outil de capture d'écran simple, façon Snipping Tool, pour Linux et Windows 11
 
 Dernière version : **2.5.1**
 
+## Mac (macOS 12 et plus, Intel et Apple Silicon)
+
+[Télécharger l'image disque](https://raw.githubusercontent.com/Laurzya/laurzya-capture-releases/main/laurzya-capture_latest_universal.dmg), l'ouvrir et glisser Laurzya Capture dans Applications.
+Elle n'est pas signée par Apple : si macOS la bloque, Réglages Système > Confidentialité et sécurité > « Ouvrir quand même ».
+À la première capture, autorise « Enregistrement de l'écran » au même endroit. Pas encore de vidéo sur Mac.
+
 ## Windows 11 (version à tester)
 
 Télécharge puis lance : [Laurzya-Capture-2.3.0-windows-x64-setup.exe](https://github.com/InvisibleDawn/Laurzya-capture-releases/raw/main/windows/Laurzya-Capture-2.3.0-windows-x64-setup.exe).

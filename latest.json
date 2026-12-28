@@ -14,5 +14,9 @@
   "rpm": {
     "file": "2.5.2/laurzya-capture-2.5.2-1.x86_64.rpm",
     "sha256": "d91549bf91295c5ffed022792cf157ad45ee1e736607a17f8fc2b51df063d175"
+  },
+  "dmg": {
+    "file": "2.5.2/laurzya-capture_2.5.2_universal.dmg",
+    "sha256": "601073cdf148dff1059bff73d8155aa630669eac11556501218418e0b6b7d712"
   }
 }
