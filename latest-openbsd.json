@@ -1,14 +1,14 @@
 {
-  "version": "2.5.2",
-  "notes": "### Réparé\n- Vidéo plus sûre : si l'enregistrement s'arrête tout seul (disque plein, écran perdu…), il se termine tout de suite et le message dit pourquoi. Une vidéo illisible n'est plus annoncée comme enregistrée.\n- Si Laurzya Capture plante pendant une vidéo, l'écran n'est plus filmé et la vidéo déjà faite est gardée.\n- OpenBSD : raccourci Maj+Super+S ajouté à l'ouverture de session, mini-barre hors de la zone filmée, mises à jour depuis l'application.",
-  "notes_en": "### Fixed\n- Safer video: if recording stops by itself (disk full, screen lost…), it ends right away and the message says why. An unreadable video is no longer reported as saved.\n- If Laurzya Capture crashes during a video, the screen is no longer recorded and the video made so far is kept.\n- OpenBSD: Shift+Super+S shortcut added at login, mini bar kept out of the recorded area, updates from the app.",
-  "notes_es": "### Corregido\n- Vídeo más seguro: si la grabación se detiene sola (disco lleno, pantalla perdida…), termina enseguida y el mensaje dice por qué. Un vídeo ilegible ya no se anuncia como guardado.\n- Si Laurzya Capture falla durante un vídeo, la pantalla deja de grabarse y se conserva el vídeo ya hecho.\n- OpenBSD: atajo Mayús+Super+S añadido al iniciar sesión, minibarra fuera de la zona grabada, actualizaciones desde la aplicación.",
+  "version": "2.5.3",
+  "notes": "### Réparé\n- La fenêtre ne se fige plus et ne plante plus quand il faut beaucoup de mémoire, ni dans une machine virtuelle sans carte graphique.\n- L'application répond aussi pendant une animation.\n- « Redémarrer » rouvre bien l'application après une mise à jour (dès la prochaine).",
+  "notes_en": "### Fixed\n- The window no longer freezes or crashes when a lot of memory is needed, nor in a virtual machine without a graphics card.\n- The app also responds during an animation.\n- “Restart” really reopens the app after an update (from the next one).",
+  "notes_es": "### Corregido\n- La ventana ya no se congela ni falla cuando hace falta mucha memoria, ni en una máquina virtual sin tarjeta gráfica.\n- La aplicación también responde durante una animación.\n- «Reiniciar» vuelve a abrir la aplicación tras una actualización (a partir de la próxima).",
   "notes_i18n": {
-    "en": "### Fixed\n- Safer video: if recording stops by itself (disk full, screen lost…), it ends right away and the message says why. An unreadable video is no longer reported as saved.\n- If Laurzya Capture crashes during a video, the screen is no longer recorded and the video made so far is kept.\n- OpenBSD: Shift+Super+S shortcut added at login, mini bar kept out of the recorded area, updates from the app.",
-    "es": "### Corregido\n- Vídeo más seguro: si la grabación se detiene sola (disco lleno, pantalla perdida…), termina enseguida y el mensaje dice por qué. Un vídeo ilegible ya no se anuncia como guardado.\n- Si Laurzya Capture falla durante un vídeo, la pantalla deja de grabarse y se conserva el vídeo ya hecho.\n- OpenBSD: atajo Mayús+Super+S añadido al iniciar sesión, minibarra fuera de la zona grabada, actualizaciones desde la aplicación."
+    "en": "### Fixed\n- The window no longer freezes or crashes when a lot of memory is needed, nor in a virtual machine without a graphics card.\n- The app also responds during an animation.\n- “Restart” really reopens the app after an update (from the next one).",
+    "es": "### Corregido\n- La ventana ya no se congela ni falla cuando hace falta mucha memoria, ni en una máquina virtual sin tarjeta gráfica.\n- La aplicación también responde durante una animación.\n- «Reiniciar» vuelve a abrir la aplicación tras una actualización (a partir de la próxima)."
   },
   "tgz": {
-    "file": "2.5.2/laurzya-capture-2.5.2.tgz",
-    "sha256": "8b9026c5ad194099cb0aba9bde34ee96d6dc0867c48c85450d58e05a270ac37d"
+    "file": "2.5.3/laurzya-capture-2.5.3.tgz",
+    "sha256": "448b4c36e51f8b16d64d315d9d0363e7e3684822e1bd9a983710ea0b99600f0e"
   }
 }
