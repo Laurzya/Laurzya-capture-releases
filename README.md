@@ -10,9 +10,9 @@ Dernière version : **2.5.2**
 Elle n'est pas signée par Apple : si macOS la bloque, Réglages Système > Confidentialité et sécurité > « Ouvrir quand même ».
 À la première capture, autorise « Enregistrement de l'écran » au même endroit. Pas encore de vidéo sur Mac.
 
-## Windows 11 (version à tester)
+## Windows 10 et 11
 
-Télécharge puis lance : [Laurzya-Capture_2.4.0_x64-setup.exe](https://github.com/Laurzya/Laurzya-capture-releases/raw/main/2.4.0/Laurzya-Capture_2.4.0_x64-setup.exe).
+Télécharge puis lance : [laurzya-capture_latest_x64-setup.exe](https://raw.githubusercontent.com/Laurzya/laurzya-capture-releases/main/laurzya-capture_latest_x64-setup.exe).
 L'installateur n'est pas encore signé : Windows peut afficher « Windows a protégé votre ordinateur » → « Informations complémentaires » → « Exécuter quand même ».
 
 ## Debian / Ubuntu

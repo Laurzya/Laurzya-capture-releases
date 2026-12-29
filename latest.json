@@ -18,5 +18,9 @@
   "dmg": {
     "file": "2.5.2/laurzya-capture_2.5.2_universal.dmg",
     "sha256": "601073cdf148dff1059bff73d8155aa630669eac11556501218418e0b6b7d712"
+  },
+  "exe": {
+    "file": "2.5.3/laurzya-capture_2.5.3_x64-setup.exe",
+    "sha256": "aaf02fbf805575336eb6f3789f4385ea71e79cfd79bb5292fca3b51db7d8c44c"
   }
 }
